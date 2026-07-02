@@ -41,7 +41,7 @@ While standard ML approaches rely heavily on throwing raw sensor data into black
 - **Physics-Informed Feature Engineering**: Instead of relying solely on raw data, we inject astronomical domain knowledge by analytically calculating daylight duration, distance from solar noon, and proxy solar elevation.
 
 - **Algorithmic Ensemble Optimization**: Rather than manual trial-and-error, our pipeline uses `scipy.optimize` to mathematically discover the global optimal weighting of our CatBoost, LightGBM, and XGBoost models based on Out-Of-Fold (OOF) predictions.
-- **Dynamic Notebook Compilation**: The project features a unique programmatic generation tool (`generate_notebook.py`) that compiles our heavily modularized Python codebase back into standalone, Kaggle-friendly Jupyter notebooks, eliminating the copy-paste errors typical in competitive data science workflows.
+
 
 
 ---
@@ -56,9 +56,7 @@ mix_solar/
 │   └── test_df_1.csv           # Test data (3,335 rows)
 │
 ├── notebooks/                  # Exploratory Data Analysis (EDA) & Prototyping
-│   ├── generate_notebook.py    # Auto-generates baseline notebooks
-│   ├── generate_winning_notebook.py
-│   └── generate_grandmaster_notebook.py
+
 │
 ├── src/                        # Core source code
 │   ├── config.py               # Centralized configuration (hyperparameters, paths)
